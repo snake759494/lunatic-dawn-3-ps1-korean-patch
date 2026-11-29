@@ -1,14 +1,14 @@
 {
-  "version": "v1.0",
+  "version": "v1.1",
   "game": "Lunatic Dawn III (Japan) SLPS-01749",
   "patches": [
     {
-      "xdelta": "Lunatic_Dawn_III_KO_v1.0.xdelta",
+      "xdelta": "Lunatic_Dawn_III_KO_v1.1.xdelta",
       "xdelta_hash": {
-        "size": 230841,
-        "md5": "f817e6f3ff79ec408a8528ff890c3658",
-        "sha1": "f8b1bc45ef54e1c3fdb61cc5ddbf9f53fcb0ea75",
-        "sha256": "d1f3aadf0de80d3824cf49a69ed92e3b93264cf88205962bc33a5ce29f7da0bd"
+        "size": 230808,
+        "md5": "29c5f662a6eb67b8dbf5f9ee90aa629b",
+        "sha1": "369af39ac619c57a1eec8c60b138767e92eb609a",
+        "sha256": "1a8ea77601a3a4af72ff14df9774b08246639c25531b0e40f94bfeaf9589db46"
       },
       "source": {
         "size": 283695888,
@@ -18,9 +18,9 @@
       },
       "result": {
         "size": 283695888,
-        "md5": "d58ad1dff5d392ff66db207aab6c7563",
-        "sha1": "96f0c37654576be57b91636c0bed31063cb3ade5",
-        "sha256": "c9dd3314f610adcebba11e184dc45a1f5b067ed197a46a71a9fc30cd05dde0b9"
+        "md5": "46cb6d0a3c2d1660e60ef906bd632d89",
+        "sha1": "f7a59099dbd66745b703d83c679eb8ad7f9f1ae8",
+        "sha256": "cb260d741cb785f874430cb03ede04e7ceec88846d2ae24cfc24946f5d4a53e5"
       }
     }
   ]

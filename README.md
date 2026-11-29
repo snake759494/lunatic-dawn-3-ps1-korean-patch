@@ -14,7 +14,7 @@ PS1 일본판 **ルナティックドーンIII (루나틱 던 III, SLPS-01749)**
 2. xdeltaUI 같은 도구로 **Track 1** 에 xdelta를 적용합니다. (Patch = xdelta, Source File = 원본 Track 1 BIN, Output File = 새 파일명)
    - 명령줄:
      ```
-     xdelta3 -d -s "Lunatic Dawn III (Japan) (Track 1).bin" Lunatic_Dawn_III_KO_v1.0.xdelta "Lunatic Dawn III (Korean) (Track 1).bin"
+     xdelta3 -d -s "Lunatic Dawn III (Japan) (Track 1).bin" Lunatic_Dawn_III_KO_v1.1.xdelta "Lunatic Dawn III (Korean) (Track 1).bin"
      ```
 3. 원본 `.cue` 를 복사해 이름을 바꾸고 **첫 번째** `FILE "..."` 줄만 새 `.bin` 파일명으로 고칩니다. Track 2(음악)는 원본 그대로 씁니다.
 4. 만들어진 `.cue` 를 DuckStation 등 PS1 에뮬레이터나 ODE 장치에서 실행합니다.
@@ -24,10 +24,10 @@ PS1 일본판 **ルナティックドーンIII (루나틱 던 III, SLPS-01749)**
 | 원본 Track 1 크기 | 283,695,888 바이트 |
 | 원본 Track 1 MD5 | `a38d9cac0d8a68b6e3723dcdb95d3779` |
 | 원본 Track 1 SHA-1 | `13dc5820d39928eaccfc58269931af7c1c9ba9e3` |
-| xdelta 크기 | 230,841 바이트 |
-| xdelta SHA-256 | `d1f3aadf0de80d3824cf49a69ed92e3b93264cf88205962bc33a5ce29f7da0bd` |
-| 결과 BIN MD5 | `d58ad1dff5d392ff66db207aab6c7563` |
-| 결과 BIN SHA-256 | `c9dd3314f610adcebba11e184dc45a1f5b067ed197a46a71a9fc30cd05dde0b9` |
+| xdelta 크기 | 230,808 바이트 |
+| xdelta SHA-256 | `1a8ea77601a3a4af72ff14df9774b08246639c25531b0e40f94bfeaf9589db46` |
+| 결과 BIN MD5 | `46cb6d0a3c2d1660e60ef906bd632d89` |
+| 결과 BIN SHA-256 | `cb260d741cb785f874430cb03ede04e7ceec88846d2ae24cfc24946f5d4a53e5` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)** 은 불러오지 마세요. 글꼴과 문자열 배치가 달라 글자가 깨집니다. 메모리 카드 세이브는 그대로 쓸 수 있습니다.
@@ -41,7 +41,7 @@ PS1 일본판 **ルナティックドーンIII (루나틱 던 III, SLPS-01749)**
 - 실행 중 들어가는 이름(플레이어·동료·의뢰 대상·장소) 뒤의 조사는 「은(는)」「이(가)」「을(를)」「와(과)」 병기
 - 확인창(예/아니오) 문구는 창 너비가 맞도록 조정
 - 타이틀 로고 아래 작은 「루나틱 던 III」 표기
-- 글꼴: 갈무리11 원래 크기(12px) 한글 826자, 갈무리7(8px) 한글 197자
+- 글꼴: 갈무리11 원래 크기(12px) 한글 824자, 갈무리7(8px) 한글 197자
 
 ## 그대로 둔 것
 - 원래 영문인 그래픽(NEW GAME, LOAD GAME, OPTION, NOW LOADING 등)
@@ -57,7 +57,7 @@ mednafen PSX 코어에서 타이틀, 캐릭터 생성·이름 입력, 첫 이벤
 | ![확인창](docs/images/04_confirm.png) | ![동료](docs/images/05_follow.png) |
 | ![대화](docs/images/06_talk.png) | ![메뉴](docs/images/07_menu.png) |
 | ![아이템](docs/images/08_item.png) | ![상태](docs/images/09_status.png) |
-| ![옵션](docs/images/10_option.png) | |
+| ![옵션](docs/images/10_option.png) | ![레벨업 아이템](docs/images/11_levelup.png) |
 
 ## 문서
 - [CHANGELOG.md](CHANGELOG.md) — 변경 기록
