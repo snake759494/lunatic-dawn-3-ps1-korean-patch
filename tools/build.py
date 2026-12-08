@@ -88,7 +88,11 @@ PUNCT = {
     '・': 0x8145, 'ー': 0x815B, '…': 0x8163, '「': 0x8175, '」': 0x8176,
     '『': 0x8177, '』': 0x8178, '×': 0x817E, '％': 0x8193, '＆': 0x8195,
     '○': 0x819B, '□': 0x81A0, '△': 0x81A2, '※': 0x81A6, '＋': 0x817B,
+    # full-width forms used only in REQUEST.DAT (the request window drops 1-byte punctuation)
+    '，': 0x8143, '．': 0x8144, '：': 0x8146, '？': 0x8148, '！': 0x8149, '～': 0x8160, '（': 0x8169, '）': 0x816A,
 }
+REQ_FW = str.maketrans({',': '，', '.': '．', ':': '：', '?': '？', '!': '！', '~': '～', '(': '（', ')': '）'})
+FW_ASC = {'，': ',', '．': '.', '：': ':', '？': '?', '！': '!', '～': '~', '（': '(', '）': ')'}
 # glyphs drawn from Galmuri instead of the Japanese original
 RENDER_PUNCT = {',': 1, '.': 1, '?': 1, '!': 1, '~': 1, '(': 4, ')': 1, ':': 3, '-': 2, '/': 3, '+': 2}
 FULLW = {chr(0xFF10 + i): 0x824F + i for i in range(10)}
@@ -130,8 +134,9 @@ def plan_font(texts12, s8):
         code = PUNCT.get(ch) or FULLW.get(ch)
         cmap[ch] = code
         if code in sym: continue
-        if ch in RENDER_PUNCT:
-            cell = mkfont.render(ch, dx=RENDER_PUNCT[ch], dy=-1)
+        if FW_ASC.get(ch, ch) in RENDER_PUNCT:
+            a = FW_ASC.get(ch, ch)
+            cell = mkfont.render(a, dx=RENDER_PUNCT[a], dy=-1)
         else:
             cell = mkfont.orig_cell(oidx[code])
         sym[code] = cell
@@ -557,6 +562,8 @@ def build_title():
 FILES_ALLOC = {}
 def main(test=False):
     ko = load_tr()
+    for k in ko:
+        if k.startswith('req/'): ko[k] = ko[k].translate(REQ_FW)
     s8 = set(J(os.path.join(TR, 's8.json')))
     ko.update(grid_strings(s8))
     texts12 = [x[3] for x in FMT] + [re.sub(r'%(?!-?\d*[a-z])', '％', v) for v in ko.values()]
